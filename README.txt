@@ -1,13 +1,16 @@
-# Kandy District – Major Road Density Analysis
+# Sri Lanka Web-GIS – Kandy District
 
-### Population Context: Census of Population and Housing 2024
+### Population and Transportation Network – 2024
 
 **Study Area:** Kandy District, Central Province, Sri Lanka
 
-This Web-GIS project presents the major road network and line density analysis of Kandy District in the context of the 2024 Population Census.
+This Web-GIS project presents the spatial distribution of population in Kandy District based on 2024 population data, together with the major road network and railway lines.
 
-The map identifies spatial patterns in major road concentration to support urban and regional planning, transport infrastructure assessment, and accessibility-related planning decisions.
+The interactive web map provides a spatial overview of population distribution and transportation infrastructure to support regional planning and geographic understanding.
+
+**Datasets:**
+- Kandy District Population Data – 2024
+- Major Road Network
+- Railway Network
 
 **Tools Used:** QGIS, QGIS2WEB, Leaflet, GitHub Pages
-
-**Data Source:** Department of Census and Statistics, Sri Lanka – Census of Population and Housing 2024.
