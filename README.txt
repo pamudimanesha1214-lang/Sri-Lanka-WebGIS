@@ -1,19 +1,13 @@
-# README – Standalone qgis2web Export
+# Kandy District – Major Road Density Analysis
 
-This export is completely "self-contained".
+### Population Context: Census of Population and Housing 2024
 
-To view the map, simply open "index.html" by double-clicking it.
-No web server or additional software is required.
+**Study Area:** Kandy District, Central Province, Sri Lanka
 
-The map works because all the required JavaScript libraries are included
-in the export. The application loads the GeoJSON layer data and their styles
-directly from the local files.
+This Web-GIS project presents the major road network and line density analysis of Kandy District in the context of the 2024 Population Census.
 
-## Publishing on a Website
+The map identifies spatial patterns in major road concentration to support urban and regional planning, transport infrastructure assessment, and accessibility-related planning decisions.
 
-If you upload the entire folder to a web server, the map will work 
-immediately by opening the "index.html" file.
+**Tools Used:** QGIS, QGIS2WEB, Leaflet, GitHub Pages
 
-Example:
-
-"https://www.example.com/my-map/index.html"
+**Data Source:** Department of Census and Statistics, Sri Lanka – Census of Population and Housing 2024.
